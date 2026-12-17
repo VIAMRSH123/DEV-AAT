@@ -1,0 +1,15 @@
+# Environment for air_quality_eda.ipynb (kernel recorded as Python 3.10).
+# Pinned versions are the ones printed in the notebook's stored outputs.
+pandas==2.0.3
+numpy==1.26.4
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# Used by the notebook but not recorded in its stored outputs, so left unpinned.
+# (Verified to run with plotly 7.2.0, scipy 1.15.3.)
+plotly
+# Needed by seaborn's violin/KDE plot; the notebook fails with ModuleNotFoundError without it.
+scipy
+
+# To open and run the notebook.
+jupyter

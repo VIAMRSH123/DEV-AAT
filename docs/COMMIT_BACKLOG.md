@@ -36,7 +36,7 @@ and commits. Changes must be **additive** — the work was graded.
       notebook (from the repo root, since paths are relative), the 10 sections of the notebook, and what
       it outputs. Describe only what the notebook demonstrably does; quote findings only as recorded in
       its stored outputs.
-- [ ] **B2 — requirements.txt.** Pin to the versions recorded in the notebook's stored output
+- [x] **B2 — requirements.txt.** Pin to the versions recorded in the notebook's stored output
       (pandas 2.0.3, numpy 1.26.4, matplotlib 3.8.4, seaborn 0.13.2) plus plotly (version not recorded
       in the notebook — check `import plotly` output / cell 17 metadata before pinning; otherwise leave
       unpinned and say so) and jupyter. Verify by installing into a clean venv and executing the
@@ -71,3 +71,4 @@ and commits. Changes must be **additive** — the work was graded.
 
 2026-10-26 - audit - docs: add commit backlog from repo audit
 2026-11-21 - B1 - docs: add README explaining the air-quality EDA notebook
+2026-12-17 - B2 - docs: add requirements.txt for the air-quality notebook
